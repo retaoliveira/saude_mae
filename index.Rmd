@@ -1,6 +1,5 @@
 ---
-title: "Cartao de Saude"
-subtitle: "Informacoes essenciais em caso de urgencia"
+pagetitle: "MARIA LÚCIA MAGALHÃES DE OLIVEIRA"
 output:
   html_document:
     self_contained: true
@@ -9,7 +8,7 @@ output:
     df_print: paged
 params:
   nome: "MARIA LÚCIA MAGALHÃES DE OLIVEIRA"
-  data_atualizacao: "2026-06-24"
+  data_atualizacao: "2026-11-27"
   frase_identificacao: "Pessoa com informacoes medicas relevantes para atendimento em urgencia."
   dav_existe: true
   dav_link: "https://www.dropbox.com/scl/fi/ibka2ccn5bkvqopaotrkw/20260626135323620-2.pdf?rlkey=bctnwz4urf24cwcfuxb2wx1ly&dl=0"
@@ -22,19 +21,26 @@ params:
   contato_emergencia_2_telefone: "+55 31 99983-2555"
   tipo_sanguineo: "O+"
   alergias: "Iodo de contraste"
-  medicamentos_continuos:  "<br> 
-  1. Rilusol, Comprimido, 50 mg<br>
-  2. Centrium, Comprimido<br>
-  3. Cloridrato de bupropiona, Comprimido, 300 mg<br>
-  4. Benicar 40, Comprimido, 40 mg<br>
-  5. Succinamato desvenlafaxina, Comprimido, 100 mg<br>
-  6. Indapamida, Comprimido, 1,5 mg<br>
-  7. Donaren retard, Comprimido, 100 mg. <br>
-  8. Biotina, Comprimido, 5 mg<br>
-  9. Cálcio com vitamina D, Cápsula, 600 mg<br>
-  10. Leflunomida, Comprimido, 20 mg<br>
-  11. Procoralan 5 mg, Comprimido, 1 mg<br>
-  12. EMISTIN, Comprimido<br>"
+  medicamentos_continuos: "<br>
+  <strong>Doença Neuromuscular (AMP):</strong><br>
+  • Rilusol, Comprimido, 50 mg<br><br>
+  <strong>Pressão Arterial e Coração:</strong><br>
+  • Benicar 40, Comprimido, 40 mg<br>
+  • Indapamida, Comprimido, 2,5 mg<br>
+  • Levanlodipino, 2,5 mg<br>
+  • Procoralan 7,5 mg, Comprimido, 1 mg<br><br>
+  <strong>Artrite Reumatoide:</strong><br>
+  • Leflunomida, Comprimido, 20 mg<br><br>
+  <strong>Humor, Ansiedade e Sono:</strong><br>
+  • Cloridrato de bupropiona, Comprimido, 300 mg<br>
+  • Succinamato desvenlafaxina, Comprimido, 100 mg<br>
+  • Donaren retard, Comprimido, 100 mg<br><br>
+  <strong>Alergia:</strong><br>
+  • EMISTIN, Comprimido<br><br>
+  <strong>Vitaminas e Suplementos:</strong><br>
+  • Centrium, Comprimido<br>
+  • Biotina, Comprimido, 5 mg<br>
+  • Cálcio com vitamina D, Cápsula, 600 mg<br>"
   condicoes_relevantes: "<br> 
   Atrofia Muscular progressiva<br>
   Hipertensão arterial<br>
@@ -316,6 +322,33 @@ cat(sprintf(
 ```{r observacoes, results='asis'}
 cat(sprintf('<div class="full">%s</div>', info_item("Observacoes", params$observacoes)))
 ```
+</dl>
+</section>
+
+<section aria-labelledby="emergencia-remocao">
+<h2 id="emergencia-remocao">Procedimento de emergencia e remocao hospitalar</h2>
+<div class="alert" style="margin: 12px 0 14px;">
+  <h2>RESPEITAR OS DESEJOS NA DAV</h2>
+  <p style="margin-bottom: 0;">Em falta de ar intensa, engasgo grave, saturacao de O₂ persistente abaixo de 75% com BiPAP ou perda de consciencia, ligue primeiro para o <strong>SAMU 192</strong> (ou Bombeiros <strong>193</strong>). Informe imediatamente sobre a <strong>Atrofia Muscular Progressiva</strong>, a <strong>alergia a iodo de contraste</strong> e a existencia da <strong>DAV</strong>.</p>
+</div>
+<dl class="grid">
+  <div class="info-item urgent">
+    <dt>1. Emergencia Imediata - RISCO AGUDO</dt>
+    <dd><strong>SAMU: 192</strong> | Bombeiros: <strong>193</strong><br>Acionar em falta de ar intensa, saturacao persistente abaixo de 75% com BiPAP, engasgo grave, labios/dedos arroxeados ou desmaio.</dd>
+  </div>
+  <div class="info-item">
+    <dt>2. Ambulancia do plano de saude</dt>
+    <dd><strong>Assefaz: 0800 703 4545</strong><br>Carteirinha: <code>00010300063184005</code><br>WhatsApp: <strong>(61) 99266-1978</strong></dd>
+  </div>
+  <div class="info-item full">
+    <dt>3. O que informar ao telefone e na chegada</dt>
+    <dd>
+      1) <strong>Paciente e endereco:</strong> "Estou com uma paciente idosa, Maria Lúcia Magalhães de Oliveira, portadora de Atrofia Muscular Progressiva com comprometimento motor e respiratório. Endereço: Rua Saturno, 41 - Santa Lúcia - Belo Horizonte/MG."<br>
+      2) <strong>Hospital de preferencia:</strong> Felicio Rocho.<br>
+      3) <strong>Alertas obrigatorios:</strong> Alergia a <strong>iodo de contraste</strong>; <strong>RESPEITAR OS DESEJOS NA DAV</strong>.<br>
+      4) <strong>Chegada:</strong> Va a entrada para abrir o portao e guiar a equipe ate o quarto quando chegarem.
+    </dd>
+  </div>
 </dl>
 </section>
 
