@@ -272,19 +272,19 @@ if (isTRUE(params$dav_existe)) {
 <h2 id="contatos">Contatos de emergencia</h2>
 <dl class="grid">
 ```{r contatos, results='asis'}
-cat(info_item("Contato 1", paste(
+cat(info_item("Contato 1", paste0("<br>", paste(
   safe_value(params$contato_emergencia_1_nome),
   sprintf("(%s)", safe_value(params$contato_emergencia_1_relacao)),
   safe_value(params$contato_emergencia_1_telefone),
   sep = " - "
-), urgent = TRUE))
+)), urgent = TRUE))
 
-cat(info_item("Contato 2", paste(
+cat(info_item("Contato 2", paste0("<br>", paste(
   safe_value(params$contato_emergencia_2_nome),
   sprintf("(%s)", safe_value(params$contato_emergencia_2_relacao)),
   safe_value(params$contato_emergencia_2_telefone),
   sep = " - "
-)))
+))))
 ```
 </dl>
 </section>
