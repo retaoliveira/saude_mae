@@ -326,27 +326,27 @@ cat(sprintf('<div class="full">%s</div>', info_item("Observacoes", params$observ
 </section>
 
 <section aria-labelledby="emergencia-remocao">
-<h2 id="emergencia-remocao">Procedimento de emergencia e remocao hospitalar</h2>
+<h2 id="emergencia-remocao">Procedimento de emergência e remoção hospitalar</h2>
 <div class="alert" style="margin: 12px 0 14px;">
   <h2>RESPEITAR OS DESEJOS NA DAV</h2>
-  <p style="margin-bottom: 0;">Em falta de ar intensa, engasgo grave, saturacao de O₂ persistente abaixo de 75% com BiPAP ou perda de consciencia, ligue primeiro para o <strong>SAMU 192</strong> (ou Bombeiros <strong>193</strong>). Informe imediatamente sobre a <strong>Atrofia Muscular Progressiva</strong>, a <strong>alergia a iodo de contraste</strong> e a existencia da <strong>DAV</strong>.</p>
+  <p style="margin-bottom: 0;">Em falta de ar intensa, engasgo grave, saturação de O₂ persistente abaixo de 75% com BiPAP ou perda de consciência, ligue primeiro para o <strong>SAMU 192</strong> (ou Bombeiros <strong>193</strong>). Informe imediatamente sobre a <strong>Atrofia Muscular Progressiva</strong>, as alergias (<strong>iodo de contraste e alergia de contato</strong>) e a existência da <strong>DAV</strong>.</p>
 </div>
 <dl class="grid">
   <div class="info-item urgent">
-    <dt>1. Emergencia Imediata - RISCO AGUDO</dt>
-    <dd><strong>SAMU: 192</strong> | Bombeiros: <strong>193</strong><br>Acionar em falta de ar intensa, saturacao persistente abaixo de 75% com BiPAP, engasgo grave, labios/dedos arroxeados ou desmaio.</dd>
+    <dt>1. Emergência Imediata - RISCO AGUDO</dt>
+    <dd><br><strong>SAMU: 192</strong> | Bombeiros: <strong>193</strong><br>Acionar em falta de ar intensa, saturação persistente abaixo de 75% com BiPAP, engasgo grave, lábios/dedos arroxeados ou desmaio.</dd>
   </div>
   <div class="info-item">
-    <dt>2. Ambulancia do plano de saude</dt>
-    <dd><strong>Assefaz: 0800 703 4545</strong><br>Carteirinha: <code>00010300063184005</code><br>WhatsApp: <strong>(61) 99266-1978</strong></dd>
+    <dt>2. Ambulância do plano de saúde</dt>
+    <dd><br><strong>Assefaz: 0800 703 4545</strong><br>Carteirinha: <code>00010300063184005</code><br>WhatsApp: <strong>(61) 99266-1978</strong></dd>
   </div>
   <div class="info-item full">
     <dt>3. O que informar ao telefone e na chegada</dt>
-    <dd>
-      1) <strong>Paciente e endereco:</strong> "Estou com uma paciente idosa, Maria Lúcia Magalhães de Oliveira, portadora de Atrofia Muscular Progressiva com comprometimento motor e respiratório. Endereço: Rua Saturno, 41 - Santa Lúcia - Belo Horizonte/MG."<br>
-      2) <strong>Hospital de preferencia:</strong> Felicio Rocho.<br>
-      3) <strong>Alertas obrigatorios:</strong> Alergia a <strong>iodo de contraste</strong>; <strong>RESPEITAR OS DESEJOS NA DAV</strong>.<br>
-      4) <strong>Chegada:</strong> Va a entrada para abrir o portao e guiar a equipe ate o quarto quando chegarem.
+    <dd><br>
+      1) <strong>Paciente e endereço:</strong> "Estou com uma paciente idosa, Maria Lúcia Magalhães de Oliveira, portadora de Atrofia Muscular Progressiva com comprometimento motor e respiratório. Endereço: Rua Saturno, 41 - Santa Lúcia - Belo Horizonte/MG."<br>
+      2) <strong>Hospital de preferência:</strong> Felicio Rocho.<br>
+      3) <strong>Alertas obrigatórios:</strong> Alergia a <strong>iodo de contraste</strong> e <strong>alergia de contato</strong>; <strong>RESPEITAR OS DESEJOS NA DAV</strong>.<br>
+      4) <strong>Chegada:</strong> Vá à entrada para abrir o portão e guiar a equipe até o quarto quando chegarem.
     </dd>
   </div>
 </dl>
