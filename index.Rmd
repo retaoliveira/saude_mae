@@ -20,7 +20,7 @@ params:
   contato_emergencia_2_relacao: "Sobrinha"
   contato_emergencia_2_telefone: "+55 31 99983-2555"
   tipo_sanguineo: "O+"
-  alergias: "Iodo de contraste"
+  alergias: "Iodo de contraste<br>Alergia de contato"
   medicamentos_continuos: "<br>
   <strong>Doença Neuromuscular (AMP):</strong><br>
   • Rilusol, Comprimido, 50 mg<br><br>
@@ -38,7 +38,7 @@ params:
   <strong>Alergia:</strong><br>
   • EMISTIN, Comprimido<br><br>
   <strong>Vitaminas e Suplementos:</strong><br>
-  • Centrium, Comprimido<br>
+  • Centrum, Comprimido<br>
   • Biotina, Comprimido, 5 mg<br>
   • Cálcio com vitamina D, Cápsula, 600 mg<br>"
   condicoes_relevantes: "<br> 
@@ -199,12 +199,12 @@ h2 {
 }
 
 dt {
-  margin: 0 0 4px;
+  margin: 0 0 6px;
   color: var(--muted);
-  font-size: 0.82rem;
+  font-size: 1rem;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0;
+  letter-spacing: 0.02em;
 }
 
 dd {
