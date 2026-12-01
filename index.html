@@ -1506,6 +1506,67 @@ font-size: 1.65rem;
 grid-template-columns: 1fr;
 }
 }
+@page {
+size: A4;
+margin: 10mm;
+}
+@media print {
+html, body {
+background: #fff;
+font-size: 13.2px;
+line-height: 1.38;
+-webkit-print-color-adjust: exact;
+print-color-adjust: exact;
+}
+.page {
+max-width: 100%;
+margin: 0;
+padding: 0;
+}
+.topbar {
+padding-bottom: 10px;
+}
+h1 {
+font-size: 1.6rem;
+}
+.alert {
+margin: 10px 0;
+padding: 10px 14px;
+break-inside: avoid;
+page-break-inside: avoid;
+}
+.button {
+min-height: auto;
+padding: 6px 12px;
+font-size: 0.9rem;
+}
+section {
+margin-top: 14px;
+}
+h2 {
+margin-bottom: 7px;
+font-size: 1.1rem;
+break-after: avoid;
+page-break-after: avoid;
+}
+.grid {
+gap: 8px;
+}
+.info-item {
+padding: 8px 11px;
+break-inside: avoid;
+page-break-inside: avoid;
+}
+dt {
+margin-bottom: 3px;
+font-size: 0.85rem;
+}
+.footer {
+margin-top: 14px;
+padding-top: 8px;
+font-size: 0.85rem;
+}
+}
 </style>
 <main class="page">
 <header class="topbar">
@@ -1518,7 +1579,7 @@ Pessoa com informacoes medicas relevantes para atendimento em urgencia.
 </p>
 </div>
 <div class="updated">
-Atualizado em<br><strong>2026-11-27</strong>
+Atualizado em<br><strong>2026-12-01</strong>
 </div>
 </header>
 <div class="alert">
@@ -1633,7 +1694,7 @@ Carteirinha / matricula
 Medicos de referencia
 </dt>
 <dd>
-Nao informado
+Dr. Mauro Vidigal (Hospital Madre Teresa)
 </dd>
 </div>
 </div>
@@ -1716,7 +1777,8 @@ engasgo grave, lábios/dedos arroxeados ou desmaio.
 Maria Lúcia Magalhães de Oliveira, portadora de Atrofia Muscular
 Progressiva com comprometimento motor e respiratório. Endereço: Rua
 Saturno, 41 - Santa Lúcia - Belo Horizonte/MG.”<br>2) <strong>Hospital
-de preferência:</strong> Felicio Rocho.<br>3) <strong>Alertas
+de destino:</strong> Hospital Madre Teresa (paciente do
+<strong>Dr. Mauro Vidigal</strong>).<br>3) <strong>Alertas
 obrigatórios:</strong> Alergia a <strong>iodo de contraste</strong> e
 <strong>alergia de contato</strong>; <strong>RESPEITAR OS DESEJOS NA
 DAV</strong>.<br>4) <strong>Chegada:</strong> Vá à entrada para abrir o

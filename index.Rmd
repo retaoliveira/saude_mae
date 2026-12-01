@@ -8,7 +8,7 @@ output:
     df_print: paged
 params:
   nome: "MARIA LÚCIA MAGALHÃES DE OLIVEIRA"
-  data_atualizacao: "2026-11-27"
+  data_atualizacao: "2026-12-01"
   frase_identificacao: "Pessoa com informacoes medicas relevantes para atendimento em urgencia."
   dav_existe: true
   dav_link: "https://www.dropbox.com/scl/fi/ibka2ccn5bkvqopaotrkw/20260626135323620-2.pdf?rlkey=bctnwz4urf24cwcfuxb2wx1ly&dl=0"
@@ -47,7 +47,7 @@ params:
   Artrite Reumatóide"
   plano_saude: "Assefaz - Esmeralda"
   numero_carteirinha: "00010300063184005"
-  medicos_referencia: "Nao informado"
+  medicos_referencia: "Dr. Mauro Vidigal (Hospital Madre Teresa)"
   documentos_exames_link: "https://www.dropbox.com/scl/fo/27vlt9bonydqlt8b80s70/AOXIlszMPHgl1jxrgQicdhI?rlkey=tnatttivhjrh3usgtdbcyv39g&dl=0"
   observacoes: "Nao informado"
 header-includes:
@@ -247,6 +247,80 @@ dd {
     grid-template-columns: 1fr;
   }
 }
+
+@page {
+  size: A4;
+  margin: 10mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    font-size: 13.2px;
+    line-height: 1.38;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .page {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .topbar {
+    padding-bottom: 10px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  .alert {
+    margin: 10px 0;
+    padding: 10px 14px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .button {
+    min-height: auto;
+    padding: 6px 12px;
+    font-size: 0.9rem;
+  }
+
+  section {
+    margin-top: 14px;
+  }
+
+  h2 {
+    margin-bottom: 7px;
+    font-size: 1.1rem;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .grid {
+    gap: 8px;
+  }
+
+  .info-item {
+    padding: 8px 11px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  dt {
+    margin-bottom: 3px;
+    font-size: 0.85rem;
+  }
+
+  .footer {
+    margin-top: 14px;
+    padding-top: 8px;
+    font-size: 0.85rem;
+  }
+}
 </style>
 
 <main class="page">
@@ -335,7 +409,7 @@ cat(sprintf('<div class="full">%s</div>', info_item("Observacoes", params$observ
 ```{r emergencia, results='asis'}
 cat('<div class="info-item urgent"><dt>1. Emergência Imediata - RISCO AGUDO</dt><dd><strong>SAMU: 192</strong> | Bombeiros: <strong>193</strong><br>Acionar em falta de ar intensa, saturação persistente abaixo de 75% com BiPAP, engasgo grave, lábios/dedos arroxeados ou desmaio.</dd></div>')
 cat('<div class="info-item"><dt>2. Ambulância do plano de saúde</dt><dd><strong>Assefaz: 0800 703 4545</strong><br>Carteirinha: <code>00010300063184005</code><br>WhatsApp: <strong>(61) 99266-1978</strong></dd></div>')
-cat('<div class="info-item full"><dt>3. O que informar ao telefone e na chegada</dt><dd>1) <strong>Paciente e endereço:</strong> "Estou com uma paciente idosa, Maria Lúcia Magalhães de Oliveira, portadora de Atrofia Muscular Progressiva com comprometimento motor e respiratório. Endereço: Rua Saturno, 41 - Santa Lúcia - Belo Horizonte/MG."<br>2) <strong>Hospital de preferência:</strong> Felicio Rocho.<br>3) <strong>Alertas obrigatórios:</strong> Alergia a <strong>iodo de contraste</strong> e <strong>alergia de contato</strong>; <strong>RESPEITAR OS DESEJOS NA DAV</strong>.<br>4) <strong>Chegada:</strong> Vá à entrada para abrir o portão e guiar a equipe até o quarto quando chegarem.</dd></div>')
+cat('<div class="info-item full"><dt>3. O que informar ao telefone e na chegada</dt><dd>1) <strong>Paciente e endereço:</strong> "Estou com uma paciente idosa, Maria Lúcia Magalhães de Oliveira, portadora de Atrofia Muscular Progressiva com comprometimento motor e respiratório. Endereço: Rua Saturno, 41 - Santa Lúcia - Belo Horizonte/MG."<br>2) <strong>Hospital de destino:</strong> Hospital Madre Teresa (paciente do <strong>Dr. Mauro Vidigal</strong>).<br>3) <strong>Alertas obrigatórios:</strong> Alergia a <strong>iodo de contraste</strong> e <strong>alergia de contato</strong>; <strong>RESPEITAR OS DESEJOS NA DAV</strong>.<br>4) <strong>Chegada:</strong> Vá à entrada para abrir o portão e guiar a equipe até o quarto quando chegarem.</dd></div>')
 ```
 </dl>
 </section>
