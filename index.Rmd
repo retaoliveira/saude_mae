@@ -47,7 +47,7 @@ params:
   Artrite Reumatóide"
   plano_saude: "Assefaz - Esmeralda"
   numero_carteirinha: "00010300063184005"
-  medicos_referencia: "Dr. Mauro Vidigal (Hospital Madre Teresa)"
+  medicos_referencia: "Dr. Mauro Vidigal (Pneumologista — Hospital Madre Teresa)<br>Dr. Leonardo Cruz (Neurologista)"
   documentos_exames_link: "https://www.dropbox.com/scl/fo/27vlt9bonydqlt8b80s70/AOXIlszMPHgl1jxrgQicdhI?rlkey=tnatttivhjrh3usgtdbcyv39g&dl=0"
   observacoes: "Nao informado"
 header-includes:
