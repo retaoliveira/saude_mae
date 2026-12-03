@@ -8,7 +8,7 @@ output:
     df_print: paged
 params:
   nome: "MARIA LÚCIA MAGALHÃES DE OLIVEIRA"
-  data_atualizacao: "2026-12-01"
+  data_atualizacao: "2026-12-03"
   frase_identificacao: "Pessoa com informacoes medicas relevantes para atendimento em urgencia."
   dav_existe: true
   dav_link: "https://www.dropbox.com/scl/fi/ibka2ccn5bkvqopaotrkw/20260626135323620-2.pdf?rlkey=bctnwz4urf24cwcfuxb2wx1ly&dl=0"
@@ -23,18 +23,18 @@ params:
   alergias: "Iodo de contraste<br>Alergia de contato"
   medicamentos_continuos: "<br>
   <strong>Doença Neuromuscular (AMP):</strong><br>
-  • Rilusol, Comprimido, 50 mg<br><br>
+  • Rilusol, Comprimido, 50 mg (2 vezes ao dia)<br><br>
   <strong>Pressão Arterial e Coração:</strong><br>
   • Benicar 40, Comprimido, 40 mg<br>
   • Indapamida, Comprimido, 2,5 mg<br>
   • Levanlodipino, 2,5 mg<br>
   • Procoralan 7,5 mg, Comprimido, 1 mg<br><br>
   <strong>Artrite Reumatoide:</strong><br>
-  • Leflunomida, Comprimido, 20 mg<br><br>
+  • Leflunomida, Comprimido, 20 mg (2ª, 4ª e 6ª)<br><br>
   <strong>Humor, Ansiedade e Sono:</strong><br>
   • Cloridrato de bupropiona, Comprimido, 300 mg<br>
-  • Succinamato desvenlafaxina, Comprimido, 100 mg<br>
-  • Donaren retard, Comprimido, 100 mg<br><br>
+  • Succinamato desvenlafaxina, Comprimido, 150 mg<br>
+  • Donaren retard, Comprimido, 150 mg<br><br>
   <strong>Alergia:</strong><br>
   • EMISTIN, Comprimido<br><br>
   <strong>Vitaminas e Suplementos:</strong><br>
@@ -47,7 +47,7 @@ params:
   Artrite Reumatóide"
   plano_saude: "Assefaz - Esmeralda"
   numero_carteirinha: "00010300063184005"
-  medicos_referencia: "Dr. Mauro Vidigal (Pneumologista — Hospital Madre Teresa)<br>Dr. Leonardo Cruz (Neurologista)"
+  medicos_referencia: "Dra. Sabrina Barbosa (Paliativista — (31) 99833-4054)<br>Dr. Mauro Vidigal (Pneumologista — Hospital Madre Teresa)<br>Dr. Leonardo Cruz (Neurologista)"
   documentos_exames_link: "https://www.dropbox.com/scl/fo/27vlt9bonydqlt8b80s70/AOXIlszMPHgl1jxrgQicdhI?rlkey=tnatttivhjrh3usgtdbcyv39g&dl=0"
   observacoes: "Nao informado"
 header-includes:
@@ -403,11 +403,11 @@ cat(sprintf('<div class="full">%s</div>', info_item("Observacoes", params$observ
 <h2 id="emergencia-remocao">Procedimento de emergência e remoção hospitalar</h2>
 <div class="alert" style="margin: 12px 0 14px;">
 <h2>RESPEITAR OS DESEJOS NA DAV</h2>
-<p style="margin-bottom: 0;">Em falta de ar intensa, engasgo grave, saturação de O₂ persistente abaixo de 75% com BiPAP ou perda de consciência, ligue primeiro para o <strong>SAMU 192</strong> (ou Bombeiros <strong>193</strong>). Informe imediatamente sobre a <strong>Atrofia Muscular Progressiva</strong>, as alergias (<strong>iodo de contraste e alergia de contato</strong>) e a existência da <strong>DAV</strong>.</p>
+<p style="margin-bottom: 0;">Em falta de ar intensa, engasgo grave, saturação de O₂ persistente abaixo de 88% ou perda de consciência, ligue primeiro para o <strong>SAMU 192</strong> (ou Bombeiros <strong>193</strong>). Informe imediatamente sobre a <strong>Atrofia Muscular Progressiva</strong>, as alergias (<strong>iodo de contraste e alergia de contato</strong>) e a existência da <strong>DAV</strong>.</p>
 </div>
 <dl class="grid">
 ```{r emergencia, results='asis'}
-cat('<div class="info-item urgent"><dt>1. Emergência Imediata - RISCO AGUDO</dt><dd><strong>SAMU: 192</strong> | Bombeiros: <strong>193</strong><br>Acionar em falta de ar intensa, saturação persistente abaixo de 75% com BiPAP, engasgo grave, lábios/dedos arroxeados ou desmaio.</dd></div>')
+cat('<div class="info-item urgent"><dt>1. Emergência Imediata - RISCO AGUDO</dt><dd><strong>SAMU: 192</strong> | Bombeiros: <strong>193</strong><br>Acionar em falta de ar intensa, saturação persistente abaixo de 88%, engasgo grave, lábios/dedos arroxeados ou desmaio.</dd></div>')
 cat('<div class="info-item"><dt>2. Ambulância do plano de saúde</dt><dd><strong>Assefaz: 0800 703 4545</strong><br>Carteirinha: <code>00010300063184005</code><br>WhatsApp: <strong>(61) 99266-1978</strong></dd></div>')
 cat('<div class="info-item full"><dt>3. O que informar ao telefone e na chegada</dt><dd>1) <strong>Paciente e endereço:</strong> "Estou com uma paciente idosa, Maria Lúcia Magalhães de Oliveira, portadora de Atrofia Muscular Progressiva com comprometimento motor e respiratório. Endereço: Rua Saturno, 41 - Santa Lúcia - Belo Horizonte/MG."<br>2) <strong>Hospital de destino:</strong> Hospital Madre Teresa (paciente do <strong>Dr. Mauro Vidigal</strong>).<br>3) <strong>Alertas obrigatórios:</strong> Alergia a <strong>iodo de contraste</strong> e <strong>alergia de contato</strong>; <strong>RESPEITAR OS DESEJOS NA DAV</strong>.<br>4) <strong>Chegada:</strong> Vá à entrada para abrir o portão e guiar a equipe até o quarto quando chegarem.</dd></div>')
 ```
